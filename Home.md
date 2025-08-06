@@ -62,7 +62,7 @@ This page provides step-by-step instructions for setting up an emulator for Cast
    - Download [Emulator.zip](Home#zips) from the Installers page.  
    - Use [WinRAR](Home#software-installers) to extract the contents of Emulator.zip into the now-empty Castle Crashers folder.  
    - Ensure all files are extracted directly into the folder (not a subfolder).  
-   ![Extract Emulator.zip](Home#zips)
+   ![Extract Emulator.zip](https://github.com/user-attachments/assets/0d05c9ed-e556-4173-958b-437636b8124b)
 
 5. **Run the Emulator**  
    - Locate the emulator executable (typically provided in Emulator.zip) and run it to start Castle Crashers with the emulator configuration.  
