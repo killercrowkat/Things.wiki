@@ -11,10 +11,13 @@ This page provides direct download links and brief descriptions for installing v
 - **[Voicemeeter](https://download.vb-audio.com/Download_CABLE/Voicemeeter8Setup_v3119.zip)** - A virtual audio mixer for managing audio inputs and outputs, useful for gaming and streaming setups.
 - **[Hamachi](https://secure.logmein.com/hamachi.msi)** - A VPN tool for creating virtual networks, often used for multiplayer gaming.
 - **[Roblox](https://setup.rbxcdn.com/version-3f74e22590714de4-RobloxPlayerInstaller.exe)** - The installer for Roblox, a platform for playing and creating user-generated games.
-- **[Emulator.zip](emulator.zip)** - A bundled emulator package (ensure you have the correct file path or hosting for this local file).
-- **[Games.zip](https://drive.google.com/file/d/1ssj8Aco5JaR74V2XTYOG11PdmZreyRa6/view?usp=sharing)** - A collection of game files, hosted on Google Drive for easy access.
 
-## Exe's you may need
-
+## Files You may need
+[autoclicker](https://sourceforge.net/projects/orphamielautoclicker)
+[tinytask](https://tinytask.net/download.html)
 
 ## Zips for other pages
+- **[Emulator.zip](https://drive.google.com/file/d/1cGcb8h2-nCPXk9lI0sSJup_N7aPNOXZh/view?usp=sharing)** - A bundled emulator package (ensure you have the correct file path or hosting for this local file).
+- **[Games.zip](https://drive.google.com/file/d/1ssj8Aco5JaR74V2XTYOG11PdmZreyRa6/view?usp=sharing)** - A collection of game files, hosted on Google 
+- **[installers.zip](https://drive.google.com/file/d/1JYH7tRha3KwUrpknA7E-mDalsVBG8bF8/view?usp=sharing)** - All the installers put into one zip
+Drive for easy access.
