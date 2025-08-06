@@ -65,6 +65,7 @@ This page provides step-by-step instructions for setting up an emulator for Cast
    ![Extract Emulator.zip](https://github.com/user-attachments/assets/0d05c9ed-e556-4173-958b-437636b8124b)
 
 5. **Run the Emulator**  
-   - Locate the emulator executable (typically provided in Emulator.zip) and run it to start Castle Crashers with the emulator configuration.  
+   - Locate the emulator executable (castle.exe) and run it to start Castle Crashers with the emulator configuration.
+   - Or go to steam and run the castle crashers game and it will open the emulator
    - Follow any additional prompts or configuration steps provided by the emulator.
 
