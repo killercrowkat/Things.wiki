@@ -17,20 +17,8 @@ Welcome to the Installers page of the Software Setup Wiki. This page provides do
 - **[AutoClicker](https://sourceforge.net/projects/orphamielautoclicker)** - A simple tool for automating mouse clicks, useful for specific gaming or testing scenarios.
 - **[TinyTask](https://tinytask.net/download.html)** - A lightweight automation tool for recording and playing back repetitive tasks.
 
-## Archived Files
+## Zips
 
 - **[Emulator.zip](https://drive.google.com/file/d/1cGcb8h2-nCPXk9lI0sSJup_N7aPNOXZh/view?usp=sharing)** - A bundled package containing emulator files for use with the Emulator page.
 - **[Games.zip](https://drive.google.com/file/d/1ssj8Aco5JaR74V2XTYOG11PdmZreyRa6/view?usp=sharing)** - A collection of game files, hosted on Google Drive for easy access. Refer to the Games page for usage details.
 - **[Installers.zip](https://drive.google.com/file/d/1JYH7tRha3KwUrpknA7E-mDalsVBG8bF8/view?usp=sharing)** - A single ZIP file containing all the installers listed above for convenient downloading.
-
-## Notes
-
-- Always verify that you are downloading files from trusted sources to ensure safety and security.
-- Ensure you have appropriate permissions to download and install these applications.
-- For archived files (e.g., Emulator.zip, Games.zip), check the respective wiki pages (Emulator, Games) for detailed setup instructions.
-
-## Navigation
-
-- [Home](Home.md) - Return to the main wiki page.
-- [Games](Games.md) - Guides for setting up games and emulator shortcuts.
-- [Emulator](Emulator.md) - Instructions for configuring the main emulator.
