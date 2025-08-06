@@ -1,8 +1,8 @@
-# Installers
+# Files
 
 This page provides direct download links and brief descriptions for installing various software and tools, including Steam, Vencord, and other utilities to enhance your gaming and emulator setup.
 
-## Available Installers
+## Installers
 
 - **[Steam](https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe)** - The official installer for Steam, a popular gaming platform for purchasing and playing games.
 - **[WinRAR](https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-713.exe)** - A powerful archiving tool for compressing and extracting files, ideal for managing game and emulator files.
@@ -13,3 +13,8 @@ This page provides direct download links and brief descriptions for installing v
 - **[Roblox](https://setup.rbxcdn.com/version-3f74e22590714de4-RobloxPlayerInstaller.exe)** - The installer for Roblox, a platform for playing and creating user-generated games.
 - **[Emulator.zip](emulator.zip)** - A bundled emulator package (ensure you have the correct file path or hosting for this local file).
 - **[Games.zip](https://drive.google.com/file/d/1ssj8Aco5JaR74V2XTYOG11PdmZreyRa6/view?usp=sharing)** - A collection of game files, hosted on Google Drive for easy access.
+
+## Exe's you may need
+
+
+## Zips for other pages
