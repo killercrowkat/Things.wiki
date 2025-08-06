@@ -4,14 +4,14 @@ This page provides step-by-step instructions for setting up an emulator for Cast
 
 ## Prerequisites
 
-- **[WinRAR](https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-713.exe)** - Required for extracting the Emulator.zip file.
-- **[Steam](https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe)** - Required to install and manage Castle Crashers.
-- **[Emulator.zip](https://drive.google.com/file/d/1cGcb8h2-nCPXk9lI0sSJup_N7aPNOXZh/view?usp=sharing)** - The emulator package, available from the Installers page.
+- **[WinRAR](Home#software-installers)** - Required for extracting the Emulator.zip file.
+- **[Steam](Home#software-installers)** - Required to install and manage Castle Crashers.
+- **[Emulator.zip](Home#zips)** - The emulator package, available from the Installers page.
 
 ## Setup Instructions
 
 1. **Install Steam and Castle Crashers**  
-   - Download and install Steam using the [Steam installer](https://cdn.fastly.steamstatic.com/client/installer/SteamSetup.exe) if you haven't already.
+   - Download and install Steam using the [Steam installer](Home#software-installers) if you haven't already.
    - Open Steam, log in, and navigate to the Library.
    - Search for *Castle Crashers* and install the game.
 
@@ -26,10 +26,10 @@ This page provides step-by-step instructions for setting up an emulator for Cast
    - **Warning**: Ensure you are in the correct folder to avoid deleting important system files.
 
 4. **Extract Emulator.zip**  
-   - Download [Emulator.zip](https://drive.google.com/file/d/1cGcb8h2-nCPXk9lI0sSJup_N7aPNOXZh/view?usp=sharing) from the Installers page.  
-   - Use [WinRAR](https://www.win-rar.com/fileadmin/winrar-versions/winrar/winrar-x64-713.exe) to extract the contents of Emulator.zip into the now-empty Castle Crashers folder.  
+   - Download [Emulator.zip](Home#zips) from the Installers page.  
+   - Use [WinRAR](Home#software-installers) to extract the contents of Emulator.zip into the now-empty Castle Crashers folder.  
    - Ensure all files are extracted directly into the folder (not a subfolder).  
-   ![Extract Emulator.zip](https://github.com/user-attachments/assets/0d05c9ed-e556-4173-958b-437636b8124b)
+   ![Extract Emulator.zip](Home#zips)
 
 5. **Run the Emulator**  
    - Locate the emulator executable (typically provided in Emulator.zip) and run it to start Castle Crashers with the emulator configuration.  
