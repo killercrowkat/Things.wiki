@@ -7,7 +7,6 @@ Welcome to the Software Setup Wiki! This guide provides comprehensive instructio
 - [Installers](#installers) - Download links for Steam, Vencord, and other software tools.
 - [Emulator Setup Guide](#emulator-setup-guide) - Instructions for configuring the emulator for Castle Crashers.
 - [Games Setup Guide](#games-setup-guide) - Steps to extract and configure games from Games.zip.
-- [Spicetify Setup](#spicetify-setup) - Guide for setting up Spicetify to customize Spotify.
 
 ## Installers
 
