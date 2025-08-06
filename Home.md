@@ -107,7 +107,7 @@ This section provides detailed instructions for setting up Spicetify to customiz
 
 - **[WinRAR](#software-installers)** - Required for extracting Spicetify.zip.
 - **[Spotify](https://download.scdn.co/SpotifySetup.exe)** - The Spotify desktop app, required for Spicetify to function.
-- **[Spicetify.zip](#zips)** - The Spicetify package containing `spictify.exe` and the installation `.bat` file.
+- **[Spicetify.zip](#zips)** - The Spicetify package containing `startspotify.bat` file.
 
 ### Setup Instructions
 
@@ -121,15 +121,10 @@ This section provides detailed instructions for setting up Spicetify to customiz
 
 3. **Extract Spicetify.zip**  
    - Use [WinRAR](#software-installers) to extract Spicetify.zip to a folder of your choice (e.g., `C:\Spicetify`).  
-   - Ensure the extracted folder contains `spictify.exe` and the installation `.bat` file (e.g., `install.bat`).
+   - Ensure the extracted folder contains `startspotify.bat` file.
 
 4. **Run the Installation Batch File**  
    - Navigate to the extracted Spicetify folder in File Explorer.  
    - Locate the `startspotify.bat` file and double-click to run it.
    - The batch file will download and install Spicetify, configuring it to work with your Spotify installation.  
    - Follow any on-screen prompts, such as granting permissions or confirming Spotify’s path.
-
-5. **Apply Spicetify Customizations**  
-   - After installation, open a terminal (Command Prompt or PowerShell) in the Spicetify folder.  
-   - Run `spictify.exe backup apply` to apply custom themes and extensions included in Spicetify.zip.  
-   - Explore additional themes or extensions via the [Spicetify Marketplace](https://spicetify.app/docs/getting-started/marketplace) if desired.
