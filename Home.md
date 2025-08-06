@@ -1,7 +1,7 @@
 # Navigation
 
 - [Games](Games) - , includes Friday Night Funkin' (FNF) and emulator shortcuts.
-- [Emulator](wiki#emulator-setup-guide) - Instructions for configuring and using the main emulator.
+- [Emulator](Home#emulator-setup-guide) - Instructions for configuring and using the main emulator.
 - [Installers](Home#installers) - Installation for Steam, Vencord, and other software.
 
 # Installers
