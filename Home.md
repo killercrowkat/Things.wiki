@@ -45,12 +45,12 @@ This section provides step-by-step instructions for setting up an emulator for C
 ### Prerequisites
 
 - **[WinRAR](#software-installers)** - Required for extracting Emulator.zip.
-- **[Steam](#software-installers)** - Required to install and manage Castle Crashers.
+- **[Steam](#software-installers)** - Required to install and manage Castle Crashers (optional)
 - **[Emulator.zip](#zips)** - The emulator package.
 
 ### Setup Instructions
 
-1. **Install Steam and Castle Crashers**  
+1. **Install Steam and Castle Crashers** (optional)
    - Download and install [Steam](#software-installers) if not already installed.  
    - Open Steam, log in, and go to your Library.  
    - Search for *Castle Crashers* and install the game.
