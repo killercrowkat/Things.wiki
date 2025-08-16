@@ -2,6 +2,9 @@
 
 Welcome to the Software Setup Wiki! This guide provides comprehensive instructions for setting up games, emulators, and essential software tools to enhance your gaming experience. Use the navigation below to jump to specific sections for installing software, configuring emulators, setting up games
 
+### Extra Help
+If You need some extra help download **[Parsec](https://parsec.app/downloads)** and make a account this will let me request to control your pc
+
 ## Navigation
 
 - [Installers](#installers) - Download links for Steam, Vencord, and other software tools.
@@ -33,6 +36,7 @@ This section provides download links and descriptions for essential software and
 - **[Games.zip](https://drive.google.com/file/d/1ssj8Aco5JaR74V2XTYOG11PdmZreyRa6/view?usp=sharing)** - A collection of game files, including Friday Night Funkin' (FNF), for use with the [Games Setup Guide](#games-setup-guide).
 - **[Installers.zip](https://drive.google.com/file/d/1JYH7tRha3KwUrpknA7E-mDalsVBG8bF8/view?usp=sharing)** - A single ZIP containing all the installers listed above for convenience.
 - **[Spicetify.zip](https://drive.google.com/file/d/1LqxJJYgeZzfJR7HJDlf8naPWL4NXukbQ/view?usp=sharing)** - A package for customizing Spotify, see [Spicetify Setup](#spicetify-setup) for instructions.
+- **[PersonaQ.zip](persona)** - Includes the Persona Q games ready for install requires [Emulator.zip](https://drive.google.com/file/d/1cGcb8h2-nCPXk9lI0sSJup_N7aPNOXZh/view?usp=sharing).
 
 ## Emulator Setup Guide
 
